@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixi + Skia PDF Bridge</title>
+  <style>
+    body { margin: 0; background: #0a0a0a; font-family: system-ui, sans-serif; overflow: hidden; }
+    #ui-overlay {
+      position: absolute; top: 10px; left: 10px; z-index: 10;
+      display: flex; gap: 8px; flex-wrap: wrap;
+    }
+    button {
+      padding: 8px 14px; background: #2a2a2a; color: #fff; border: 1px solid #444;
+      border-radius: 6px; cursor: pointer; transition: 0.2s;
+    }
+    button:hover { background: #3a3a3a; border-color: #6af; }
+    button:active { transform: scale(0.97); }
+    #status {
+      position: absolute; bottom: 10px; left: 10px; color: #666; font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div id="ui-overlay">
+    <span style="color:#888; margin:0 5px;">Загрузка...</span>
+  </div>
+  <div id="status">Initializing...</div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
