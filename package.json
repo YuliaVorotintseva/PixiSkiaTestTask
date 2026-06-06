@@ -9,8 +9,12 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "canvaskit-wasm": "^0.41.1",
-    "pixi.js": "7.2.4"
+    "pixi.js": "7.2.4",
+    "@pixi/canvas-display": "7.2.4",
+    "@pixi/canvas-graphics": "7.2.4",
+    "@pixi/canvas-renderer": "7.2.4",
+    "@pixi/canvas-sprite": "7.2.4",
+    "canvaskit-wasm": "^0.41.1"
   },
   "devDependencies": {
     "@types/node": "^25.9.1",
